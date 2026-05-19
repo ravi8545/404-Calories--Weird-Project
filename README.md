@@ -75,7 +75,7 @@ npm run build
 
 Visit `http://localhost:5173` to experience the chaos!
 
-## 📁 New Files Added
+## 📁File Details
 
 ### Components:
 - `src/components/FakeLoadingScreen/` - Fake loading overlay
@@ -84,12 +84,6 @@ Visit `http://localhost:5173` to experience the chaos!
 - `src/components/FakeCaptcha/` - Fake CAPTCHA screen
 - `src/components/FakeAds/` - Random banner ads
 - `src/utils/uselessPopups.js` - List of funny messages
-
-### CSS Files:
-- All components have their own `.css` files with cursed styling
-
-## 📝 Modified Files
-
 - `src/App.jsx` - Added popup/toast management and FakeAds component
 - `src/index.css` - Cursed global color palette and animations
 - `src/components/LoginPopup/` - Moving button + fake loading
