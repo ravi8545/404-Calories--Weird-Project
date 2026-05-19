@@ -1,0 +1,214 @@
+/* CURSED PLACE ORDER STYLES */
+.place-order {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 50px;
+  margin-top: 50px;
+  background: linear-gradient(135deg, rgba(255, 190, 11, 0.1), rgba(0, 245, 255, 0.1));
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px dashed var(--cursed-pink);
+  transform: rotate(-1deg);
+}
+
+.cursed-order-form {
+  /* Already styled above */
+}
+
+.GoBack {
+  width: max(10vw, 120px);
+  padding: 12px 15px;
+  background: linear-gradient(135deg, #000, #333);
+  border: 2px solid var(--cursed-cyan);
+  color: var(--cursed-yellow);
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 3px 3px 0px var(--cursed-cyan);
+  text-transform: uppercase;
+}
+
+.cursed-back-btn {
+  /* Alias for GoBack */
+}
+
+.GoBack:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px var(--cursed-cyan);
+  background: var(--cursed-cyan);
+  color: #000;
+}
+
+.place-order-left {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cursed-order-left {
+  /* Already styled above */
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--cursed-pink);
+}
+
+.cursed-form-title {
+  background: linear-gradient(90deg, var(--cursed-pink), var(--cursed-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.place-order-left input {
+  margin-bottom: 15px;
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--cursed-cyan);
+  border-radius: 0px;
+  outline-color: var(--cursed-pink);
+  background: #fff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+}
+
+.cursed-input {
+  /* Used for consistent styling */
+}
+
+.place-order-left input:focus {
+  border-color: var(--cursed-pink);
+  box-shadow: 0 0 15px rgba(255, 0, 110, 0.3);
+  transform: rotate(-1deg);
+  background: #fffacd;
+}
+
+.place-order-left .multi-fields {
+  display: flex;
+  gap: 15px;
+}
+
+.place-order-left .multi-fields input {
+  flex: 1;
+}
+
+.place-order-right {
+  flex: 1;
+  width: 100%;
+}
+
+.cursed-order-right {
+  /* Already styled above */
+}
+
+.cursed-cart-total {
+  background: linear-gradient(135deg, #fffacd 0%, #fff 100%);
+  border: 3px solid var(--cursed-yellow);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 5px 5px 0px rgba(255, 190, 11, 0.3);
+  transform: rotate(2deg);
+}
+
+.place-order .cart-total {
+  margin: 30px 0;
+}
+
+.cart-total-details {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.price-text {
+  color: var(--cursed-pink) !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+}
+
+.final-price {
+  background: linear-gradient(90deg, var(--cursed-cyan), var(--cursed-yellow));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 24px !important;
+}
+
+.cursed-hr {
+  border: none;
+  border-top: 2px dashed var(--cursed-pink);
+  margin: 10px 0;
+}
+
+/* CURSED CHECKOUT BUTTON */
+.cursed-checkout-btn {
+  width: 100%;
+  margin: 30px 0;
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #ff006e, #ffbe0b);
+  border: 2px solid #000;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
+  transform: rotate(-2deg);
+}
+
+.cursed-checkout-btn:hover:not(:disabled) {
+  transform: translate(-3px, -3px) rotate(0deg);
+  box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(135deg, #ffbe0b, #ff006e);
+}
+
+.cursed-checkout-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.3);
+}
+
+.cursed-checkout-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #ccc;
+}
+
+.confirmation-counter {
+  text-align: center;
+  font-size: 12px;
+  color: var(--cursed-cyan);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  animation: cursedPulse 1.5s ease-in-out infinite;
+}
+
+@media (max-width: 900px) {
+  .place-order {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 750px) {
+  .place-order {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

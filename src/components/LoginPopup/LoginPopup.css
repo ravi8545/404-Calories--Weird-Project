@@ -1,0 +1,165 @@
+.login-popup {
+  position: absolute;
+  z-index: 1;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, rgba(255, 0, 110, 0.4), rgba(0, 245, 255, 0.4));
+  display: grid;
+}
+
+.login-popup-container {
+  place-self: center;
+  width: max(23vw, 330px);
+  color: #000;
+  background: linear-gradient(135deg, #fff 0%, #fffacd 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px 30px;
+  border-radius: 15px;
+  border: 3px solid #ff006e;
+  font-size: 14px;
+  animation: cursedPopupIn 0.6s ease-out;
+  transform: rotate(-2deg);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes cursedPopupIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8) rotate(-5deg);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-2deg);
+  }
+}
+
+.cursed-login {
+  /* Already styled above */
+}
+
+.login-popup-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ff006e;
+}
+
+.cursed-title {
+  font-size: 24px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff006e, #ffbe0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.login-popup-title img {
+  width: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.close-icon:hover {
+  transform: rotate(90deg) scale(1.3);
+  filter: hue-rotate(100deg);
+}
+
+.login-popup-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cursed-inputs input {
+  outline: none;
+  border: 2px solid #00f5ff;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.cursed-input {
+  border: 2px dashed #ffbe0b !important;
+}
+
+.cursed-input:focus {
+  border-color: #ff006e !important;
+  box-shadow: 0 0 15px rgba(255, 0, 110, 0.3);
+  transform: rotate(1deg);
+}
+
+.cursed-input::placeholder {
+  color: #999;
+  font-size: 12px;
+}
+
+/* MOVING LOGIN BUTTON */
+.moving-login-btn {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: #fff;
+  background: linear-gradient(90deg, #ff006e, #ffbe0b);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 0, 110, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.moving-login-btn:hover {
+  transform: scale(1.08) rotate(-2deg);
+  box-shadow: 0 8px 20px rgba(255, 0, 110, 0.6);
+}
+
+.moving-login-btn:active {
+  transform: scale(0.95);
+}
+
+.cursed-button {
+  /* Alias for moving-login-btn */
+}
+
+.login-popup-condition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: -15px;
+}
+
+.login-popup-condition input {
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.login-popup-condition p {
+  color: #676767;
+  font-size: 12px;
+}
+
+.cursed-toggle-text {
+  color: #676767;
+  font-size: 13px;
+  text-align: center;
+}
+
+.cursed-toggle-text span {
+  color: #ff006e;
+  font-weight: 600;
+  cursor: pointer;
+  padding-left: 4px;
+  text-decoration: underline;
+  transition: all 0.3s ease;
+}
+
+.cursed-toggle-text span:hover {
+  color: #00f5ff;
+  transform: scale(1.1);
+}
+

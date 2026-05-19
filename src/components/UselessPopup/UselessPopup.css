@@ -1,0 +1,135 @@
+/* CURSED POPUP STYLES */
+.useless-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.useless-popup-container {
+  background: linear-gradient(135deg, #ffbe0b 0%, #ff006e 50%, #00f5ff 100%);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 350px;
+  border: 3px solid #000;
+  transform: rotate(-3deg);
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+/* INTENTIONALLY TINY CLOSE BUTTON */
+.tiny-close-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 50%;
+  padding: 0;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tiny-close-btn:hover {
+  transform: scale(1.3);
+  background: #ff006e;
+  color: #fff;
+}
+
+.popup-emoji {
+  font-size: 60px;
+  margin-bottom: 15px;
+  animation: popupBounce 0.6s ease-in-out;
+}
+
+@keyframes popupBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(10deg);
+  }
+}
+
+.popup-message {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  margin: 15px 0;
+  line-height: 1.4;
+}
+
+.popup-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.popup-btn-yes,
+.popup-btn-maybe,
+.popup-btn-no {
+  padding: 8px 12px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.popup-btn-yes {
+  background: #00f5ff;
+  color: #000;
+}
+
+.popup-btn-yes:hover {
+  background: #000;
+  color: #00f5ff;
+  transform: scale(1.1);
+}
+
+.popup-btn-maybe {
+  background: #ffbe0b;
+  color: #000;
+}
+
+.popup-btn-maybe:hover {
+  background: #000;
+  color: #ffbe0b;
+  transform: skewX(-5deg);
+}
+
+.popup-btn-no {
+  background: #ff006e;
+  color: #fff;
+}
+
+.popup-btn-no:hover {
+  background: #fff;
+  color: #ff006e;
+  transform: rotate(5deg);
+}
+
+.popup-footer {
+  font-size: 10px;
+  color: #000;
+  margin-top: 10px;
+  font-style: italic;
+  opacity: 0.7;
+  transform: rotate(-2deg);
+}

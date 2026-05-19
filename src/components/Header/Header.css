@@ -1,0 +1,185 @@
+/* CURSED HEADER STYLES */
+header {
+  height: 34vw;
+  margin: 30px auto;
+  background: linear-gradient(135deg, #ff006e 0%, #00f5ff 50%, #ffbe0b 100%);
+  background-size: 400% 400%;
+  animation: cursedHeaderGradient 8s ease infinite;
+  position: relative;
+  border-radius: 0px;
+  border: 4px dashed #000;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.3);
+  transform: rotate(-2deg);
+  overflow: hidden;
+}
+
+.cursed-header {
+  /* Alias for header */
+}
+
+@keyframes cursedHeaderGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Animated background pattern */
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(255, 255, 255, 0.1) 10px,
+    rgba(255, 255, 255, 0.1) 20px
+  );
+  animation: slidePattern 20s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes slidePattern {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100px);
+  }
+}
+
+.header-contents {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 1.5vw;
+  max-width: 50%;
+  bottom: 10%;
+  left: 6vw;
+  animation: fadeIn 3s;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 12px;
+  border: 3px solid #000;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.3);
+  transform: rotate(-1deg);
+}
+
+.cursed-title {
+  font-weight: 900;
+  color: var(--cursed-pink);
+  font-size: max(3.9vw, 22px);
+  text-shadow: 3px 3px 0px #00f5ff, 6px 6px 0px #ffbe0b;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  animation: titleBounce 2s ease-in-out infinite;
+}
+
+@keyframes titleBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(1deg);
+  }
+}
+
+.cursed-subtitle {
+  text-align: left;
+  color: var(--dark);
+  font-size: 0.95vw;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.header-contents button {
+  border: 2px solid #000;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 900;
+  font-size: max(1vw, 13px);
+  padding: 1vw 2.3vw;
+  background: linear-gradient(135deg, var(--cursed-pink), var(--cursed-yellow));
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 4px 4px 0px #000;
+}
+
+.cursed-button {
+  /* Alias for header button */
+}
+
+.header-contents button:hover {
+  transform: translate(-3px, -3px) rotate(2deg);
+  box-shadow: 7px 7px 0px #000;
+  background: linear-gradient(135deg, var(--cursed-yellow), var(--cursed-cyan));
+}
+
+.header-contents button:active {
+  transform: translate(0px, 0px);
+  box-shadow: 2px 2px 0px #000;
+}
+
+@media (max-width: 1050px) {
+  header {
+    height: 40vw;
+  }
+
+  .header-contents {
+    max-width: 45%;
+    padding: 20px;
+  }
+
+  .cursed-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 750px) {
+  header {
+    border-radius: 12px;
+  }
+
+  .header-contents {
+    max-width: 65%;
+    padding: 15px;
+  }
+
+  .cursed-subtitle {
+    display: none;
+  }
+
+  .header-contents button {
+    padding: 2vw 4vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-contents {
+    max-width: 85%;
+    padding: 12px;
+  }
+
+  .cursed-subtitle {
+    display: none;
+  }
+
+  .header-contents button {
+    padding: 2vw 3.5vw;
+  }
+}

@@ -1,0 +1,166 @@
+/* CURSED FOOTER STYLES */
+footer {
+  color: #fff;
+  background: linear-gradient(135deg, #000, #1a1a1a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 8vw;
+  padding-top: 80px;
+  margin-top: 100px;
+  border-top: 4px dashed var(--cursed-pink);
+  position: relative;
+}
+
+.cursed-footer {
+  /* Already styled above */
+}
+
+.footer-content {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 80px;
+}
+
+.cursed-footer-content {
+  /* Already styled above */
+}
+
+.footer-content p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.cursed-footer-text {
+  color: var(--cursed-yellow) !important;
+  font-weight: 600;
+}
+
+.footer-content-left,
+.footer-content-right,
+.footer-content-center {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+
+.cursed-footer-section {
+  /* Already styled above */
+}
+
+.cursed-footer-logo {
+  animation: logoRotate 4s linear infinite;
+}
+
+@keyframes logoRotate {
+  0% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+  100% {
+    transform: rotate(-2deg);
+  }
+}
+
+footer li {
+  list-style: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: var(--cursed-cyan);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cursed-footer-link {
+  /* Already styled above */
+}
+
+footer li:hover {
+  color: var(--cursed-yellow);
+  transform: translateX(10px);
+}
+
+footer h2 {
+  color: var(--cursed-pink);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 18px;
+  text-shadow: 2px 2px 0px var(--cursed-cyan);
+}
+
+.cursed-footer-heading {
+  /* Already styled above */
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.cursed-social {
+  /* Already styled above */
+}
+
+.footer-social-icons img {
+  width: 40px;
+  margin-right: 0;
+  transition: all 0.3s ease;
+  filter: brightness(0.8);
+  border: 2px solid var(--cursed-cyan);
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.footer-social-icons img:hover {
+  transform: scale(1.3) rotate(15deg);
+  filter: brightness(1);
+  box-shadow: 0 0 15px rgba(0, 245, 255, 0.5);
+}
+
+footer hr {
+  width: 100%;
+  height: 3px;
+  margin: 20px 0;
+  background: linear-gradient(90deg, var(--cursed-pink), var(--cursed-cyan), var(--cursed-yellow));
+  border: none;
+}
+
+.cursed-footer-hr {
+  /* Already styled above */
+}
+
+.footer-copyright {
+  text-align: center;
+  color: var(--cursed-yellow);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 12px;
+}
+
+.cursed-copyright {
+  /* Already styled above */
+}
+
+@media (max-width: 750px) {
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  footer h2 {
+    font-size: 16px;
+  }
+
+  footer li {
+    font-size: 13px;
+  }
+}

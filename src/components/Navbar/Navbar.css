@@ -1,0 +1,210 @@
+/* CURSED NAVBAR STYLES */
+.navbar {
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #ff006e 0%, #a100f2 25%, #00f5ff 50%, #ffbe0b 75%, #ff006e 100%);
+  background-size: 400% 400%;
+  animation: navbarGradient 8s ease infinite;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  padding: 15px 30px;
+  border: 3px dashed #000;
+  transform: skewY(-1deg);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes navbarGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.navbar .logo {
+  width: 150px;
+  filter: drop-shadow(3px 3px 0px #ff006e);
+  animation: logoTilt 3s ease-in-out infinite;
+}
+
+@keyframes logoTilt {
+  0%, 100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  color: #000;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.navbar-menu a {
+  transition: all 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.navbar-menu a:hover {
+  background: rgba(0, 0, 0, 0.1);
+  transform: scale(1.1) rotate(-1deg);
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar-right img {
+  width: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  filter: brightness(0.8);
+}
+
+.navbar-right img:hover {
+  transform: rotate(15deg) scale(1.2);
+}
+
+.navbar button {
+  background: linear-gradient(135deg, #000, #333);
+  font-size: 14px;
+  color: #ffbe0b;
+  border: 2px solid #ffbe0b;
+  border-radius: 8px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 3px 3px 0px #ffbe0b;
+}
+
+.navbar button:hover {
+  background: #ffbe0b;
+  color: #000;
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px #000;
+}
+
+.navbar button:active {
+  transform: translate(1px, 1px);
+}
+
+.navbar li {
+  cursor: pointer;
+}
+
+.navbar .active {
+  padding: 5px 10px;
+  border-radius: 8px;
+  color: #000;
+  background: rgba(255, 255, 255, 0.3);
+  border-bottom: 3px solid #000;
+  font-weight: bold;
+}
+
+.navbar-basket-icon {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar-basket-icon:hover {
+  transform: scale(1.15) rotate(-10deg);
+}
+
+.navbar-basket-icon .dot {
+  position: absolute;
+  min-width: 24px;
+  min-height: 24px;
+  background: linear-gradient(135deg, #ff006e, #ffbe0b);
+  border-radius: 50%;
+  top: -12px;
+  right: -12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #000;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(255, 0, 110, 0.5);
+}
+
+.navbar-basket-icon .dot p {
+  color: #fff;
+  font-size: 12px;
+  line-height: 12px;
+  font-weight: bold;
+}
+
+.navbar-basket-icon .dotHidden {
+  display: none;
+}
+
+@media (max-width: 1050px) {
+  .navbar .logo {
+    width: 140px;
+  }
+
+  .navbar-menu {
+    gap: 20px;
+    font-size: 12px;
+  }
+
+  .navbar-right {
+    gap: 20px;
+  }
+
+  .navbar-right img {
+    width: 20px;
+  }
+
+  .navbar button {
+    padding: 8px 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .navbar .logo {
+    width: 120px;
+  }
+
+  .navbar-menu {
+    gap: 15px;
+    font-size: 11px;
+  }
+
+  .navbar-right {
+    gap: 15px;
+  }
+
+  .navbar-right img {
+    width: 18px;
+  }
+
+  .navbar button {
+    padding: 7px 15px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 750px) {
+  .navbar-menu {
+    display: none;
+  }
+}

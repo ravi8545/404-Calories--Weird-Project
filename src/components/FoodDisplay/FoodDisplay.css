@@ -1,0 +1,66 @@
+/* CURSED FOOD DISPLAY STYLES */
+.food-display {
+  margin-top: 50px;
+  padding: 30px;
+  background: linear-gradient(135deg, rgba(0, 245, 255, 0.1), rgba(255, 190, 11, 0.1));
+  border-radius: 15px;
+  border: 2px dashed var(--cursed-pink);
+  transform: rotate(1deg);
+}
+
+.cursed-display {
+  /* Already styled above */
+}
+
+.food-display h2 {
+  font-size: max(2vw, 24px);
+  font-weight: 900;
+  color: var(--cursed-pink);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 0px var(--cursed-cyan);
+}
+
+.cursed-display-title {
+  /* Already styled above */
+}
+
+.food-display-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  margin-top: 30px;
+  gap: 25px;
+  row-gap: 40px;
+}
+
+.cursed-display-list {
+  /* Already styled above */
+}
+
+/* Staggered animation for food items */
+.food-display-list > div:nth-child(1) {
+  animation: slideInUp 0.5s ease-out;
+}
+
+.food-display-list > div:nth-child(2) {
+  animation: slideInUp 0.6s ease-out;
+}
+
+.food-display-list > div:nth-child(3) {
+  animation: slideInUp 0.7s ease-out;
+}
+
+.food-display-list > div:nth-child(n+4) {
+  animation: slideInUp 0.8s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px) rotate(-5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+}
